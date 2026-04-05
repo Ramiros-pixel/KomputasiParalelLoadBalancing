@@ -1,7 +1,7 @@
 # TUGAS IFB-206 KOMPUTASI PARALEL & SISTEM TERDISTRIBUSI AA
 Nama: Bagas Ramiro Saputra
 NRP:15-2024-081
-# Load Balancing dengan Round Robin
+# Load Balancing dengan Round Robin dan guided scheduling
 
 Program ini menunjukkan konsep load balancing menggunakan algoritma Round Robin.
 
